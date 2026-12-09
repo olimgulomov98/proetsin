@@ -4,7 +4,7 @@ export default function sitemap() {
     return [
         {
             url: baseUrl,
-            lastModified: new Date("2026-02-26"),
+            lastModified: new Date("2026-12-07"),
             changeFrequency: "monthly",
             priority: 1.0,
         },
