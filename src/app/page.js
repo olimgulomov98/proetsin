@@ -117,7 +117,7 @@ const videoJsonLd = {
   description:
     "Проетцин® (PROETSIN®): механизм действия и клинические данные при инфекциях носа и дыхательных путей.",
   thumbnailUrl: ["https://proetsin.uz/videos/proetsin.jpg"],
-  contentUrl: "https://proetsin.uz/videos/proetsin.mp4",
+  contentUrl: "https://serron.uz/videos/proetsin.mp4",
   embedUrl: "https://proetsin.uz/#video",
   uploadDate: "2026-12-07T00:00:00+05:00",
   duration: "PT5M37S",
@@ -235,7 +235,7 @@ export default function Home() {
                 aria-label={videoJsonLd.description}
                 data-video-title="Proetsin"
               >
-                <source src="/videos/proetsin.mp4" type="video/mp4" />
+                <source src="https://serron.uz/videos/proetsin.mp4" type="video/mp4" />
               </video>
               <p className="text-slate-600 text-[13px] md:text-[14px] mt-2">
                 {videoJsonLd.description} Видео на узбекском языке.
