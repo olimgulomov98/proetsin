@@ -1,33 +1,9 @@
 /** @type {import('next').NextConfig} */
+// Static export, served by nginx from /opt/proetsin on the own server.
+// Security headers (nosniff, X-Frame-Options, XSS, Referrer-Policy) are set in the nginx vhost.
 const nextConfig = {
-    images: {
-        formats: ["image/webp"],
-    },
-    async headers() {
-        return [
-            {
-                source: "/(.*)",
-                headers: [
-                    {
-                        key: "X-Content-Type-Options",
-                        value: "nosniff",
-                    },
-                    {
-                        key: "X-Frame-Options",
-                        value: "DENY",
-                    },
-                    {
-                        key: "X-XSS-Protection",
-                        value: "1; mode=block",
-                    },
-                    {
-                        key: "Referrer-Policy",
-                        value: "strict-origin-when-cross-origin",
-                    },
-                ],
-            },
-        ];
-    },
+  output: 'export',
+  images: { unoptimized: true },
 };
 
 module.exports = nextConfig;

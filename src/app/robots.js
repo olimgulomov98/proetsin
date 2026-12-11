@@ -4,7 +4,6 @@ export default function robots() {
             {
                 userAgent: "*",
                 allow: "/",
-                disallow: ["/_next/static/", "/_next/image/"],
             },
         ],
         sitemap: "https://proetsin.uz/sitemap.xml",
