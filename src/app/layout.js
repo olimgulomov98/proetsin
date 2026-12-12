@@ -1,4 +1,5 @@
 import "./globals.css";
+import Analytics from "@/components/Analytics";
 import { Inter, Roboto } from "next/font/google";
 
 const inter = Inter({
@@ -103,7 +104,7 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="ru" className={`${inter.variable} ${roboto.variable}`}>
-      <body className={roboto.className}>{children}</body>
+      <body className={roboto.className}>{children}<Analytics /></body>
     </html>
   );
 }
